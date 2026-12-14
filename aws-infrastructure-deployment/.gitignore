@@ -1,0 +1,51 @@
+
+
+# Ignore Terraform provider binaries in all directories
+**/.terraform/
+
+# Ignore Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Ignore Terraform variable files
+*.tfvars
+*.tfvars.json
+
+# Ignore Terraform plan files
+*.tfplan
+*.plan
+tfplan
+
+# Ignore Terraform crash logs
+crash.log
+crash.*.log
+
+# Ignore Terraform override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Ignore Terraform CLI configuration
+.terraformrc
+terraform.rc
+
+# Ignore AWS credentials
+.aws/
+credentials
+credentials.csv
+*accessKeys.csv
+
+# Ignore sensitive files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Ignore Mac system files
+.DS_Store
+
+# Ignore VS Code settings
+.vscode/
